@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eren Zere</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f4f6f9;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    /* Menü */
+    nav {
+      background-color: #1e3a5f;
+      padding: 15px 0;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-size: 16px;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* Üst kısım */
+    header {
+      background-color: #2c5282;
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+    }
+    .foto {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      background-color: #cbd5e0;
+      color: #2c5282;
+      font-size: 48px;
+      font-weight: bold;
+      line-height: 150px;
+      margin: 0 auto 20px auto;
+      border: 4px solid white;
+      overflow: hidden;
+    }
+    .foto img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    header h1 {
+      margin: 10px 0 5px 0;
+      font-size: 36px;
+    }
+    header p {
+      margin: 0;
+      font-size: 18px;
+    }
+
+    /* Bölümler */
+    .bolum {
+      max-width: 850px;
+      margin: 30px auto;
+      background-color: white;
+      padding: 25px 30px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+    .bolum h2 {
+      color: #1e3a5f;
+      border-bottom: 2px solid #2c5282;
+      padding-bottom: 5px;
+      margin-top: 0;
+    }
+
+    /* Hakkımda */
+    .hakkimda-icerik {
+      display: flex;
+      gap: 30px;
+    }
+    .hakkimda-yazi {
+      flex: 2;
+    }
+    table {
+      flex: 1;
+      border-collapse: collapse;
+      height: fit-content;
+    }
+    td {
+      padding: 8px;
+      border-bottom: 1px solid #ddd;
+    }
+    td:first-child {
+      font-weight: bold;
+      color: #555;
+    }
+
+    /* Yetenekler */
+    .yetenekler {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .yetenek {
+      background-color: #2c5282;
+      color: white;
+      padding: 10px 22px;
+      border-radius: 20px;
+      font-weight: bold;
+    }
+
+    /* Projeler */
+    .proje {
+      border-left: 4px solid #2c5282;
+      padding-left: 15px;
+      margin-bottom: 25px;
+    }
+    .proje h3 {
+      margin: 0;
+    }
+    .tarih {
+      color: #777;
+      font-size: 14px;
+    }
+    .kod-buton {
+      display: inline-block;
+      background-color: #2c5282;
+      color: white;
+      padding: 7px 15px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-size: 14px;
+    }
+    .kod-buton:hover {
+      background-color: #1e3a5f;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #1e3a5f;
+      color: white;
+      font-size: 14px;
+    }
+
+    /* Telefon ekranları için */
+    @media (max-width: 650px) {
+      .hakkimda-icerik {
+        flex-direction: column;
+      }
+      .bolum {
+        margin: 20px 10px;
+        padding: 20px;
+      }
+      nav a {
+        margin: 0 8px;
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#hakkimda">Hakkımda</a>
+    <a href="#yetenekler">Yetenekler</a>
+    <a href="#projeler">Projeler</a>
+    <a href="#iletisim">İletişim</a>
+  </nav>
+
+  <header>
+    <div class="foto">
+      <!-- Fotoğrafımı foto.jpg adıyla bu klasöre koyunca burada görünecek -->
+      <img src="foto.jpg" alt="Eren Zere" onerror="this.parentElement.innerHTML='EZ'">
+    </div>
+    <p>Merhaba, ben</p>
+    <h1>Eren Zere</h1>
+    <p>Bilgisayar Mühendisliği Öğrencisi</p>
+  </header>
+
+  <div class="bolum" id="hakkimda">
+    <h2>Hakkımda</h2>
+    <div class="hakkimda-icerik">
+      <div class="hakkimda-yazi">
+        <p>Merhaba! Ben Eren Zere. Giresunluyum ve Bilecik Şeyh Edebali Üniversitesi Bilgisayar Mühendisliği bölümünde 2. sınıf öğrencisiyim.</p>
+        <p>Programlamaya C ve Python ile başladım, daha sonra Java ile nesne yönelimli programlamayı ve HTML, CSS, JavaScript ile web geliştirmeyi öğrendim. Özellikle yazılım güvenliği ilgimi çekiyor. Hedefim, güvenli yazılımlar geliştiren ve yazılımlardaki güvenlik açıklarını bulan bir uygulama güvenliği uzmanı olmak.</p>
+      </div>
+      <table>
+        <tr><td>Ad Soyad</td><td>Eren Zere</td></tr>
+        <tr><td>Üniversite</td><td>Bilecik Şeyh Edebali Üniversitesi</td></tr>
+        <tr><td>Bölüm</td><td>Bilgisayar Mühendisliği</td></tr>
+        <tr><td>Sınıf</td><td>2. Sınıf</td></tr>
+        <tr><td>İlgi Alanı</td><td>Yazılım Güvenliği</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="bolum" id="yetenekler">
+    <h2>Yetenekler</h2>
+    <div class="yetenekler">
+      <span class="yetenek">C</span>
+      <span class="yetenek">Python</span>
+      <span class="yetenek">Java</span>
+      <span class="yetenek">HTML</span>
+      <span class="yetenek">CSS</span>
+      <span class="yetenek">JavaScript</span>
+    </div>
+  </div>
+
+  <div class="bolum" id="projeler">
+    <h2>Projeler</h2>
+
+    <div class="proje">
+      <h3>Çalışan Yönetim Sistemi</h3>
+      <span class="tarih">Temmuz 2026 · Kişisel Proje</span>
+      <p>C dilinde, Dev-C++ kullanarak geliştirdiğim menü tabanlı bir konsol uygulaması. Çalışanların ad, ID, meslek, tecrübe ve yaş bilgilerini tutuyor. Programda çalışan tablosu oluşturma, yeni çalışan ekleme, ID ile çalışan silme, ID ile çalışan bilgilerini getirme ve toplam çalışan sayısını gösterme işlemleri var. Maksimum çalışan sayısı aşıldığında veya girilen ID bulunamadığında kullanıcıya uyarı veriyor.</p>
+      <a class="kod-buton" href="cys.html">Kodu Görüntüle</a>
+    </div>
+
+    <div class="proje">
+      <h3>Mayın Tarlası Oyunu</h3>
+      <span class="tarih">2026 · Kişisel Proje</span>
+      <p>C dilinde yaptığım, konsolda oynanan bir Mayın Tarlası oyunu. 8x8'lik bir alana mayınlar rastgele yerleştiriliyor. Oyuncu hücre açabiliyor, bayrak koyabiliyor ve bayrağı kaldırabiliyor. Boş bir hücre açıldığında çevresindeki hücreler otomatik olarak açılıyor. Oyun kazanıldığında veya kaybedildiğinde tekrar oynama seçeneği sunuluyor.</p>
+      <a class="kod-buton" href="mayin.html">Kodu Görüntüle</a>
+    </div>
+
+    <div class="proje">
+      <h3>Kişisel Web Sitesi</h3>
+      <span class="tarih">Aralık 2026 · Kişisel Proje</span>
+      <p>Şu an baktığınız bu site. HTML, CSS ve JavaScript kullanarak kendimi tanıtmak için hazırladım. Telefonda da düzgün görünecek şekilde tasarladım.</p>
+    </div>
+  </div>
+
+  <div class="bolum" id="iletisim">
+    <h2>İletişim</h2>
+    <p><b>E-posta:</b> <a href="mailto:8894734@ogrenci.bilecik.edu.tr">8894734@ogrenci.bilecik.edu.tr</a></p>
+    <p><b>LinkedIn:</b> <a href="https://www.linkedin.com/in/eren-zere" target="_blank">linkedin.com/in/eren-zere</a></p>
+  </div>
+
+  <footer>
+    © <span id="yil"></span> Eren Zere
+  </footer>
+
+  <script>
+    // Alttaki yılı otomatik yazdırır
+    document.getElementById("yil").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>

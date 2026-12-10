@@ -1,0 +1,17 @@
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; background-color: #f4f6f9; color: #222; }
+nav { background-color: #1e3a5f; padding: 15px 20px; }
+nav a { color: white; text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+.kutu { max-width: 950px; margin: 30px auto; background-color: white; padding: 25px 30px;
+  border-radius: 8px; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1); }
+h1 { color: #1e3a5f; margin-top: 0; }
+.indir { display: inline-block; background-color: #2c5282; color: white; padding: 8px 16px;
+  border-radius: 5px; text-decoration: none; margin-bottom: 20px; }
+.indir:hover { background-color: #1e3a5f; }
+.kod { display: flex; border: 1px solid #ddd; border-radius: 6px; overflow-x: auto;
+  font-family: Consolas, "Courier New", monospace; font-size: 14px; line-height: 1.5; }
+.kod pre { margin: 0; flex: 1; padding: 12px 15px; font: inherit; }
+.kod pre.satirlar { flex: none; padding: 12px 10px; text-align: right; color: #999;
+  background-color: #f0f0f0; border-right: 1px solid #ddd; user-select: none; }
+.kod code { display: block; padding: 0 !important; background: white !important; font: inherit; overflow: visible !important; }
+@media (max-width: 650px) { .kutu { margin: 15px 8px; padding: 15px; } .kod { font-size: 12px; } }
